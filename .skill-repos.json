@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "把 Markdown 一键转成微信兼容的内联样式 HTML，内置 4 套主题、代码高亮、图表渲染与文末引用。"
+}
